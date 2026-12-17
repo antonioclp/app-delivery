@@ -9,7 +9,7 @@
 ![linguagem](https://img.shields.io/badge/linguagem-TypeScript-3178C6?logo=typescript&logoColor=white)
 ![stack](https://img.shields.io/badge/stack-React-087EA4?logo=react&logoColor=white)
 ![stack](https://img.shields.io/badge/stack-Vite-646CFF?logo=vite&logoColor=white)
-![status](https://img.shields.io/badge/status-em%20desenvolvimento-DBAB09)
+![status](https://img.shields.io/badge/status-parado-6E7781)
 
 </p>
 
